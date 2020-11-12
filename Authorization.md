@@ -31,4 +31,35 @@ There are a few debug endpoints to help with debugging issues related to authori
 | `/debug/Users` | Full view of the authorization Users table |
 | `/debug/Log` | Server log |
 
+## JWT Token Structure
+
+JWT tokens are used throughout this process to digitally sign the Authorization Code and the Access Token. All JWT tokens in this reference implementation utilize the HS256 algorithm. The structure of the payload for the two types of tokens are shown below:
+
+### Authorization Code Payload Structure
+
+```
+{
+  "aud": "http://localhost:8180", // Audience is the this auth server
+  "iss": "http://localhost:8180", // Issued by this auth server URL
+  "redirect_uri": "http://localhost:4000/client", // redirect_uri param from request
+  "exp": 1583853744, // Time of expiration (120s after iat)
+  "iat": 1583853624, // Issued at time
+  "username": "user689", // The login username for this client
+  "client_id": "0oa41ji88gUjAKHiE4x6" // The client requesting the authorization
+}
+```
+
+### Access Token Payload Structure
+
+```
+{
+  "aud": "http://localhost:8080/cpcds-server/fhir", // Audience is the protected CPCDS server
+  "iss": "http://localhost:8180", // Issued by this auth server URL
+  "exp": 1583856862, // Time of expiration (3600s after iat)
+  "iat": 1583853262, // Issued at time
+  "patient_id": "1", // Patient ID for this user
+  "client_id": "0oa41ji88gUjAKHiE4x6", // The client requesting the authorization
+  "jti": "7f9971da-ea43-4554-b9f7-3157a796175d" // Unique identifier for this token
+}
+```
 
