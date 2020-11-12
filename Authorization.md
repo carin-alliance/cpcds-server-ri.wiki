@@ -34,6 +34,8 @@ There are a few debug endpoints to help with debugging issues related to authori
 The following is an admin access token for the AWS server:
 > eyJraWQiOiJOalZCUmpZNU1EbENNVUl3TnpVNFJUQTJRelpGTURRNFF6UTJNREF5UWpWRE5qazFSVE0yUWciLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwOi8vZWMyLTE4LTIyMi0xMzctNTgudXMtZWFzdC0yLmNvbXB1dGUuYW1hem9uYXdzLmNvbTo4MDgwL2NwY2RzLXNlcnZlci9maGlyIiwicGF0aWVudF9pZCI6ImFkbWluIiwiaXNzIjoiaHR0cDovL2VjMi0xOC0yMjItMTM3LTU4LnVzLWVhc3QtMi5jb21wdXRlLmFtYXpvbmF3cy5jb206ODA4MC9jcGNkcy1zZXJ2ZXIvZmhpciIsImV4cCI6MTc3ODAwMDc1OCwiaWF0IjoxNjA1MjAwNzU4LCJjbGllbnRfaWQiOiJiMGM0NjYzNS1jMGI0LTQ0OGMtYThiOS05YmQyODJkMmUwNWEiLCJqdGkiOiIzMTE0NGQ3Yy1mYzJkLTQzOWUtOGNjNy1lYmFjMWExZTVlZmYifQ.EbsqTEWjUX8rJlj5z1-2UP2h39WA5ZWa2kGyzBXDEdDh4KU-IQinSI9PJjkJ_omZRDtjBvlaYb1l-g4PhiiBMQ
 
+The JWT Token Structure is below. A helpful tool for debugging the tokens is [jwt.io](https://jwt.io/).
+
 ## JWT Token Structure
 
 JWT tokens are used throughout this process to digitally sign the Authorization Code and the Access Token. All JWT tokens in this reference implementation utilize the HS256 algorithm. The structure of the payload for the two types of tokens are shown below:
