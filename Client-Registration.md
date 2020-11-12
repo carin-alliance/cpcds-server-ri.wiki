@@ -4,7 +4,7 @@ The authorization sequence relies on a valid client and user being registered wi
 
 ### POST /oauth/register/client
 
-Before the authorization sequence can begin the client must be registered with the system. The endpoint for this is `/register/client` and the query parameters are:
+Before the authorization sequence can begin the client must be registered with the system. The endpoint for this is `/oauth/register/client` and the query parameters are:
 | Parameter | Value |
 |-----------|-------|
 | `redirect_uri` | The redirect URI the client will use
@@ -13,7 +13,7 @@ Example:
 
 ```
 POST HTTP/1.1
-http://localhost:8180/register/client?redirect_uri=http://localhost:4000/login
+http://localhost:8080/cpcds-server/oauth/register/client?redirect_uri=http://localhost:4000/login
 ```
 
 The response to the post is 201 CREATED on success with the json body:
