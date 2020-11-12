@@ -64,4 +64,4 @@ The response to the POST is a JSON object with the following values:
 | `token_type` | `bearer` |
 | `expires_in` | The seconds until expiration (`3600`)
 
-The `access_token` is valid for 1 hour and can be used to query protected resources from the CPCDS Server. For more details on how to use the CPCDS Server view the [README](https://github.com/carin-alliance/cpcds-server-ri).
+The `access_token` is valid for 1 hour and can be used to query protected resources from the CPCDS Server. Admin tokens will be valid for 2000 days. For more details on how to use the CPCDS Server view the [README](https://github.com/carin-alliance/cpcds-server-ri).
