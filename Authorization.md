@@ -31,6 +31,9 @@ There are a few debug endpoints to help with debugging issues related to authori
 | `/debug/Users` | Full view of the authorization Users table |
 | `/debug/Log` | Server log |
 
+The following is an admin access token for the AWS server:
+> eyJraWQiOiJOalZCUmpZNU1EbENNVUl3TnpVNFJUQTJRelpGTURRNFF6UTJNREF5UWpWRE5qazFSVE0yUWciLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwOi8vZWMyLTE4LTIyMi0xMzctNTgudXMtZWFzdC0yLmNvbXB1dGUuYW1hem9uYXdzLmNvbTo4MDgwL2NwY2RzLXNlcnZlci9maGlyIiwicGF0aWVudF9pZCI6ImFkbWluIiwiaXNzIjoiaHR0cDovL2VjMi0xOC0yMjItMTM3LTU4LnVzLWVhc3QtMi5jb21wdXRlLmFtYXpvbmF3cy5jb206ODA4MC9jcGNkcy1zZXJ2ZXIvZmhpciIsImV4cCI6MTc3ODAwMDc1OCwiaWF0IjoxNjA1MjAwNzU4LCJjbGllbnRfaWQiOiJiMGM0NjYzNS1jMGI0LTQ0OGMtYThiOS05YmQyODJkMmUwNWEiLCJqdGkiOiIzMTE0NGQ3Yy1mYzJkLTQzOWUtOGNjNy1lYmFjMWExZTVlZmYifQ.EbsqTEWjUX8rJlj5z1-2UP2h39WA5ZWa2kGyzBXDEdDh4KU-IQinSI9PJjkJ_omZRDtjBvlaYb1l-g4PhiiBMQ
+
 ## JWT Token Structure
 
 JWT tokens are used throughout this process to digitally sign the Authorization Code and the Access Token. All JWT tokens in this reference implementation utilize the HS256 algorithm. The structure of the payload for the two types of tokens are shown below:
@@ -39,12 +42,12 @@ JWT tokens are used throughout this process to digitally sign the Authorization 
 
 ```
 {
-  "aud": "http://localhost:8180", // Audience is the this auth server
-  "iss": "http://localhost:8180", // Issued by this auth server URL
+  "aud": "http://localhost:8080/cpcds-server", // Audience is the this server
+  "iss": "http://localhost:8080/cpcds-server", // Issued by this server URL
   "redirect_uri": "http://localhost:4000/client", // redirect_uri param from request
   "exp": 1583853744, // Time of expiration (120s after iat)
   "iat": 1583853624, // Issued at time
-  "username": "user689", // The login username for this client
+  "username": "Patient1", // The login username for this client
   "client_id": "0oa41ji88gUjAKHiE4x6" // The client requesting the authorization
 }
 ```
@@ -54,10 +57,10 @@ JWT tokens are used throughout this process to digitally sign the Authorization 
 ```
 {
   "aud": "http://localhost:8080/cpcds-server/fhir", // Audience is the protected CPCDS server
-  "iss": "http://localhost:8180", // Issued by this auth server URL
+  "iss": "http://localhost:8080/cpcds-server/fhir", // Issued by this server URL
   "exp": 1583856862, // Time of expiration (3600s after iat)
   "iat": 1583853262, // Issued at time
-  "patient_id": "1", // Patient ID for this user
+  "patient_id": "Patient1", // Patient ID for this user
   "client_id": "0oa41ji88gUjAKHiE4x6", // The client requesting the authorization
   "jti": "7f9971da-ea43-4554-b9f7-3157a796175d" // Unique identifier for this token
 }
