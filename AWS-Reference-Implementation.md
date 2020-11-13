@@ -1,12 +1,12 @@
 # Overview
-A version of this reference implementation is hosted on AWS at http://ec2-18-222-137-58.us-east-2.compute.amazonaws.com:8080/cpcds-server
-- The fhir endpoint is http://ec2-18-222-137-58.us-east-2.compute.amazonaws.com:8080/cpcds-server/fhir
-- The oauth endpoint is http://ec2-18-222-137-58.us-east-2.compute.amazonaws.com:8080/cpcds-server/oauth
-- The debug endpoint is http://ec2-18-222-137-58.us-east-2.compute.amazonaws.com:8080/cpcds-server/debug
+A version of this reference implementation is hosted on AWS at http://cpcds-ri.org:8080/cpcds-server
+- The fhir endpoint is http://cpcds-ri.org:8080/cpcds-server/fhir
+- The oauth endpoint is http://cpcds-ri.org:8080/cpcds-server/oauth
+- The debug endpoint is http://cpcds-ri.org:8080/cpcds-server/debug
 
 ## Endpoints
 
-Using the base url http://ec2-18-222-137-58.us-east-2.compute.amazonaws.com:8080/cpcds-server the following endpoints are available:
+Using the base url http://cpcds-ri.org:8080/cpcds-server the following endpoints are available:
 | Endpoint | Method | Description |
 | -------- | ------ | ----------- |
 | `oauth/register/client` | `GET` | Webpage to register a new client |
