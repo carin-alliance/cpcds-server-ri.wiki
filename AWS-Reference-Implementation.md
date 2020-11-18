@@ -22,7 +22,7 @@ Using the base url http://cpcds-ri.org/cpcds-server the following endpoints are 
 
 ## Updating AWS
 
-1. Create a new EC2 instance: t3.large running Ubuntu 18.04 with security group "Port 8080"
+1. Create a new EC2 instance: t3.large running Ubuntu 18.04 with security group "Port 80"
 1. SSH into the instance with `ssh -i {pem file} ubuntu@{ipv6}
 1. Install docker
 ```
