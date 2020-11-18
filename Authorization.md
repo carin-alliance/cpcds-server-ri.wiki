@@ -36,7 +36,7 @@ There are a few debug endpoints to help with debugging issues related to authori
 | `/debug/Log` | Server log |
 
 The following is an admin access token for the http://cpcds-ri.org:8080/cpcds-server (valid until May 2026):
-> eyJraWQiOiJOalZCUmpZNU1EbENNVUl3TnpVNFJUQTJRelpGTURRNFF6UTJNREF5UWpWRE5qazFSVE0yUWciLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwOi8vY3BjZHMtcmkub3JnOjgwODAvY3BjZHMtc2VydmVyL2ZoaXIiLCJwYXRpZW50X2lkIjoiYWRtaW4iLCJpc3MiOiJodHRwOi8vY3BjZHMtcmkub3JnOjgwODAvY3BjZHMtc2VydmVyL2ZoaXIiLCJleHAiOjE3NzgwNzkwMzAsImlhdCI6MTYwNTI3OTAzMCwiY2xpZW50X2lkIjoiYjBjNDY2MzUtYzBiNC00NDhjLWE4YjktOWJkMjgyZDJlMDVhIiwianRpIjoiYTUzYzMwNzktMGVkNi00MmFjLWEyMmEtMTFhY2Q4ZmVhMzY0In0.L41Nx2Mqq-eE3bVYCK47Il48smed0J6dou31UnCJ4OoiVyqzfawfW67iplK6oVt8-dmdniuyKVPjVqC5wPdZGg
+> eyJraWQiOiJOalZCUmpZNU1EbENNVUl3TnpVNFJUQTJRelpGTURRNFF6UTJNREF5UWpWRE5qazFSVE0yUWciLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwOi8vY3BjZHMtcmkub3JnL2NwY2RzLXNlcnZlci9maGlyIiwicGF0aWVudF9pZCI6ImFkbWluIiwiaXNzIjoiaHR0cDovL2NwY2RzLXJpLm9yZy9jcGNkcy1zZXJ2ZXIvZmhpciIsImV4cCI6MTc3ODUzOTg1MCwiaWF0IjoxNjA1NzM5ODUwLCJjbGllbnRfaWQiOiJiMGM0NjYzNS1jMGI0LTQ0OGMtYThiOS05YmQyODJkMmUwNWEiLCJqdGkiOiIxMWUyMWJmNi1hM2FlLTQ4YzAtOTNlMS1kZjk3Y2RmZDVjMmQifQ.Mh-scaKr_HxZZ9G3oZp8sT4CRbadmmvAVhxt4LCaf8WLj_8k9Oxs2-O5oXINxW4Ef0HEOPPu29_I0jUtS1Z79g
 
 The JWT Token Structure is below. A helpful tool for debugging the tokens is [jwt.io](https://jwt.io/).
 
@@ -48,8 +48,8 @@ JWT tokens are used throughout this process to digitally sign the Authorization 
 
 ```
 {
-  "aud": "http://localhost:8080/cpcds-server", // Audience is the this server
-  "iss": "http://localhost:8080/cpcds-server", // Issued by this server URL
+  "aud": "http://localhost/cpcds-server", // Audience is the this server
+  "iss": "http://localhost/cpcds-server", // Issued by this server URL
   "redirect_uri": "http://localhost:4000/client", // redirect_uri param from request
   "exp": 1583853744, // Time of expiration (120s after iat)
   "iat": 1583853624, // Issued at time
@@ -62,8 +62,8 @@ JWT tokens are used throughout this process to digitally sign the Authorization 
 
 ```
 {
-  "aud": "http://localhost:8080/cpcds-server/fhir", // Audience is the protected CPCDS server
-  "iss": "http://localhost:8080/cpcds-server/fhir", // Issued by this server URL
+  "aud": "http://localhost/cpcds-server/fhir", // Audience is the protected CPCDS server
+  "iss": "http://localhost/cpcds-server/fhir", // Issued by this server URL
   "exp": 1583856862, // Time of expiration (3600s after iat)
   "iat": 1583853262, // Issued at time
   "patient_id": "Patient1", // Patient ID for this user
