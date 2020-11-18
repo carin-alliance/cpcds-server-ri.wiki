@@ -1,13 +1,13 @@
 # Overview
-A version of this reference implementation is hosted on AWS at http://cpcds-ri.org:8080/cpcds-server
-- The fhir endpoint is http://cpcds-ri.org:8080/cpcds-server/fhir
-- The oauth endpoint is http://cpcds-ri.org:8080/cpcds-server/oauth
-- The debug endpoint is http://cpcds-ri.org:8080/cpcds-server/debug
-- To register a new client go to http://cpcds-ri.org:8080/cpcds-server/oauth/register/client
+A version of this reference implementation is hosted on AWS at http://cpcds-ri.org/cpcds-server
+- The fhir endpoint is http://cpcds-ri.org/cpcds-server/fhir
+- The oauth endpoint is http://cpcds-ri.org/cpcds-server/oauth
+- The debug endpoint is http://cpcds-ri.org/cpcds-server/debug
+- To register a new client go to http://cpcds-ri.org/cpcds-server/oauth/register/client
 
 ## Endpoints
 
-Using the base url http://cpcds-ri.org:8080/cpcds-server the following endpoints are available:
+Using the base url http://cpcds-ri.org/cpcds-server the following endpoints are available:
 | Endpoint | Method | Description |
 | -------- | ------ | ----------- |
 | `oauth/register/client` | `GET` | Webpage to register a new client |
@@ -30,7 +30,7 @@ $ sudo apt update -y
 $ sudo snap install docker
 ```
 1. Pull the latest image: `sudo docker pull blangley/cpcds-server-ri`
-1. Run the container: `sudo docker run -d -p 8080:8080 blangley/cpcds-server-ri`
+1. Run the container: `sudo docker run -d -p 80:8080 blangley/cpcds-server-ri`
 
 Note: everytime the AWS url changes you will need to update `server_address` in `src/main/resources/hapi.properties`
 
