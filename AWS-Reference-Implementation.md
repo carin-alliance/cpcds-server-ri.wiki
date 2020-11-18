@@ -3,6 +3,7 @@ A version of this reference implementation is hosted on AWS at http://cpcds-ri.o
 - The fhir endpoint is http://cpcds-ri.org:8080/cpcds-server/fhir
 - The oauth endpoint is http://cpcds-ri.org:8080/cpcds-server/oauth
 - The debug endpoint is http://cpcds-ri.org:8080/cpcds-server/debug
+- To register a new client go to http://cpcds-ri.org:8080/cpcds-server/oauth/register/client
 
 ## Endpoints
 
