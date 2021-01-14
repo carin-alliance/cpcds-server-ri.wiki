@@ -16,7 +16,7 @@ This page is a step by step guide for connecting to this reference implementatio
 
 ## Client Registration
 
-You can register your client [here](http://cpcds-ri.org/cpcds-server/oauth/register/client). Submit your redirect uri and you will be assigned a client id and client secret. Please note this table is purged everytime an update to the server is pushed. You can see a list of all clients currently registered [here](http://cpcds-ri.org/cpcds-server/debug/Clients).
+You can register your client [here](http://cpcds-ri.org/cpcds-server/oauth/register/client). Submit your redirect uri and you will be assigned a client id and client secret. Please note this table is purged everytime an update to the server is pushed (which can happen at anytime - especially during Connectathons). Before using the server please check your client is still registered. You can see a list of all clients currently registered [here](http://cpcds-ri.org/cpcds-server/debug/Clients).
 
 ## Authorization
 
