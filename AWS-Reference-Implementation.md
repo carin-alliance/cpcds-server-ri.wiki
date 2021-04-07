@@ -41,5 +41,5 @@ Note: everytime the AWS url changes you will need to update `server_address` in 
 1. SSH into the instance with `ssh -i {pem file} ubuntu@{ipv6}`
 1. Pull the latest image: `sudo docker pull blangley/cpcds-server-ri`
 1. Stop the current image: `sudo docker stop {container name}`
-1. Run the container: `sudo docker run -d -p 80:8080 blangley/cpcds-server-ri`
+1. Run the container: `sudo docker run -d -p 80:8080 -e ADMIN_TOKEN=admin -e SERVER_ADDRESS=http://cpcds-ri.org/cpcds-server/fhir/ blangley/cpcds-server-ri`
 
