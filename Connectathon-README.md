@@ -20,7 +20,7 @@ You can register your client [here](http://cpcds-load-balancer-1134720331.us-eas
 
 ## Authorization
 
-This server requires an access token. If your client does not implement the SMART on FHIR workflow use the admin token `admin`.
+This server requires an access token obtained via the SMART on FHIR Standalone Launch Sequence.
 
 The authorization and token endpoints can be found on the [Capability Statement](http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/fhir/metadata) and [Smart Configuration](http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/.well-known/smart-configuration) files. 
 
