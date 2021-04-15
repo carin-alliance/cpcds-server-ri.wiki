@@ -6,23 +6,23 @@ This page is a step by step guide for connecting to this reference implementatio
 
 | Title | URL |
 | ----- | --- |
-| FHIR Base | http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/fhir |
-| Metadata | http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/fhir/metadata |
-| Smart Configuration | http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/.well-known/smart-configuration |
-| Debug log | http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/debug/Log |
-| Registered Clients | http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/debug/Clients |
+| FHIR Base | http://cpcds-ri.org/cpcds-server/fhir |
+| Metadata | http://cpcds-ri.org/cpcds-server/fhir/metadata |
+| Smart Configuration | http://cpcds-ri.org/cpcds-server/.well-known/smart-configuration |
+| Debug log | http://cpcds-ri.org/cpcds-server/debug/Log |
+| Registered Clients | http://cpcds-ri.org/cpcds-server/debug/Clients |
 
 # Connecting
 
 ## Client Registration
 
-You can register your client [here](http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/oauth/register/client). Submit your redirect uri and you will be assigned a client id and client secret. Please note this table is purged everytime an update to the server is pushed (which can happen at anytime - especially during Connectathons). Before using the server please check your client is still registered. You can see a list of all clients currently registered [here](http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/debug/Clients).
+You can register your client [here](http://cpcds-ri.org/cpcds-server/oauth/register/client). Submit your redirect uri and you will be assigned a client id and client secret. Please note this table is purged everytime an update to the server is pushed (which can happen at anytime - especially during Connectathons). Before using the server please check your client is still registered. You can see a list of all clients currently registered [here](http://cpcds-ri.org/cpcds-server/debug/Clients).
 
 ## Authorization
 
 This server requires an access token obtained via the SMART on FHIR Standalone Launch Sequence.
 
-The authorization and token endpoints can be found on the [Capability Statement](http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/fhir/metadata) and [Smart Configuration](http://cpcds-load-balancer-1134720331.us-east-1.elb.amazonaws.com/cpcds-server/.well-known/smart-configuration) files. 
+The authorization and token endpoints can be found on the [Capability Statement](http://cpcds-ri.org/cpcds-server/fhir/metadata) and [Smart Configuration](http://cpcds-ri.org/cpcds-server/.well-known/smart-configuration) files. 
 
 When sending a GET request to the authorization endpoint you will be prompted to log in. A full list of users and their passwords can be found on the [Authorization wiki page](https://github.com/carin-alliance/cpcds-server-ri/wiki/Authorization#users).
 
