@@ -8,15 +8,15 @@ The server will automatically include the following Users and Clients when it st
 
 ### Users
 
-| ID         | Username   | Password    | Description                                                |
-| ---------- | ---------- | ----------- | ---------------------------------------------------------- |
-| Patient1   | Patient1   | password    | Account for `Patient/Patient1` from IG Examples            |
-| PatientEx1 | PatientEx1 | password    | Account for `Patient/PatientEx1` from IG Examples          |
-| admin      | admin      | password    | Admin account which can access all resources on the server |
-| Patient2   | Patient2   | password    | Account for `Patient/026f2676-d635-47b9-af1e-95de31cda9b1` from Onyx |
-| Patient3   | Patient3   | password    | Account for `Patient/14c20e78-610b-405b-aad1-9c8f6109152c` from Onyx            |
-| Patient4   | Patient4   | password    | Account for `Patient/6da541e2-62f4-42a7-8009-23e2d97116df` from Onyx            |
-| Patient5   | Patient5   | password    | Account for `Patient/ec19f75c-c674-478c-8916-8acb2f1b0a68` from Onyx           |
+| ID         | Username   | Password    | IG Version | Description                                                |
+| ---------- | ---------- | ----------- | ---------- | ---------------------------------------------------------- |
+| Patient1   | Patient1   | password    | All        | Account for `Patient/Patient1` from IG Examples            |
+| PatientEx1 | PatientEx1 | password    | 0.1        | Account for `Patient/PatientEx1` from IG Examples          |
+| admin      | admin      | password    | All        | Admin account which can access all resources on the server |
+| Patient2   | Patient2   | password    | 0.1        | Account for `Patient/026f2676-d635-47b9-af1e-95de31cda9b1` from Onyx |
+| Patient3   | Patient3   | password    | 0.1        | Account for `Patient/14c20e78-610b-405b-aad1-9c8f6109152c` from Onyx            |
+| Patient4   | Patient4   | password    | 0.1        | Account for `Patient/6da541e2-62f4-42a7-8009-23e2d97116df` from Onyx            |
+| Patient5   | Patient5   | password    | 0.1        | Account for `Patient/ec19f75c-c674-478c-8916-8acb2f1b0a68` from Onyx           |
 
 http://cpcds-ri.org/cpcds-server/debug/Users
 
