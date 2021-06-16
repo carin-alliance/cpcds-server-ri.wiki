@@ -12,6 +12,8 @@ This page is a step by step guide for connecting to this reference implementatio
 | Debug log | http://cpcds-ri.org/cpcds-server/debug/Log |
 | Registered Clients | http://cpcds-ri.org/cpcds-server/debug/Clients |
 
+Note: A copy of the server conformant to the STU2 version of the IG is running at http://cpcds-ri.org:8080/cpcds-server
+
 # Connecting
 
 ## Client Registration
