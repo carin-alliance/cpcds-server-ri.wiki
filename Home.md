@@ -13,6 +13,10 @@ This repo is built onto of the HAPI FHIR JPA server. It then adds a couple of ad
 
 You may also care to view the [CPCDS Postman Collection](https://www.getpostman.com/collections/5ad9a0c7330ba84668c4)
 
+### Note about versions
+
+There are a couple branches with the same "base" code but to support different versions. There are differences in the code based on capability statement but the majority of it is the same. These different branches are then also loaded with different data. These branches are `1.1.0`, `stu2`, and `patient-access`.
+
 ### SMART on FHIR Authorization server
 
 The `ca.uhn.fhir.jpa.starter.authorization` package contains a very basic OAuth server. It includes functionality for token introspection, client registration, user registration, and OAuth 2.0 `authorization_code` grant flow (token and authorize endpoints). You can learn more about the endpoints [here](https://github.com/carin-alliance/cpcds-server-ri/wiki/Authorization) and more about the OAuth flow [here](https://github.com/carin-alliance/cpcds-server-ri/wiki/Authorization-&-Launch-Sequence) or from the [SMART on FHIR IG](http://www.hl7.org/fhir/smart-app-launch/).
