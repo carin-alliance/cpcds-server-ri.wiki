@@ -5,6 +5,8 @@ A version of this reference implementation is hosted on AWS at http://cpcds-ri.o
 - The debug endpoint is http://cpcds-ri.org/cpcds-server/debug
 - To register a new client go to http://cpcds-ri.org/cpcds-server/oauth/register/client
 
+Note: a STU2 version is running at http://cpcds-ri.org:8080/cpcds-server. The authorization server is not shared between these two. It is an entirely new docker container running on the same host.
+
 ## Endpoints
 
 Using the base url http://cpcds-ri.org/cpcds-server the following endpoints are available:
