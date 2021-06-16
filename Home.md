@@ -1,5 +1,9 @@
 Welcome to the cpcds-server-ri wiki!
 
+## Getting Started (Connectathon)
+
+If you are looking to connect to this server see the [Connectathon README Wiki Page](https://github.com/carin-alliance/cpcds-server-ri/wiki/Connectathon-README).
+
 ## Getting Started (Code Developer)
 
 This repo is built onto of the HAPI FHIR JPA server. It then adds a couple of additional features:
