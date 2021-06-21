@@ -8,7 +8,7 @@ This page is a step by step guide for connecting to this reference implementatio
 | ----- | --- |
 | FHIR Base | http://cpcds-ri.org/cpcds-server/fhir |
 | Metadata | http://cpcds-ri.org/cpcds-server/fhir/metadata |
-| Smart Configuration | http://cpcds-ri.org/cpcds-server/.well-known/smart-configuration |
+| Smart Configuration | http://cpcds-ri.org/cpcds-server/fhir/.well-known/smart-configuration |
 | Debug log | http://cpcds-ri.org/cpcds-server/debug/Log |
 | Registered Clients | http://cpcds-ri.org/cpcds-server/debug/Clients |
 
