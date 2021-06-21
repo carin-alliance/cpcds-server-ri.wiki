@@ -61,5 +61,12 @@ The `ca.uhn.fhir.jpa.starter.debug` package contains endpoints for debug use. Th
 - `/Users` to get a webpage view of the Users table in the authorization server
 - `/Log` to get the raw text of the logs
 - `/UpdateClient?client_id={id}` to PUT a client.
+```
+{
+    "id": "{id}",
+    "secret": "{secret}",
+    "redirectUri": "{redirect uri}"
+}
+```
 
 This last request is helpful in connectathons since everytime the server is restarted the clients table is not persisted. As such instead of making clients re-register and obtain new credentials everytime you can add the client back with the same details as before. 
