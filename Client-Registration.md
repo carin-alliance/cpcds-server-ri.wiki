@@ -2,9 +2,9 @@
 
 The authorization sequence relies on a valid client and user being registered with the system. In the image of this server on docker hub a few users and clients are already loaded. A web interface is provided at `/oauth/register/client` a new client. This interface uses the underlying POST requests described in the next section to complete the registration process.
 
-http://cpcds-ri.org/cpcds-server/oauth/register/client
+http://cpcds-ri.org/cpcds-server/fhir/oauth/register/client
 
-### POST /oauth/register/client
+### POST /fhir/oauth/register/client
 
 Before the authorization sequence can begin the client must be registered with the system. The endpoint for this is `/oauth/register/client` and the query parameters are:
 | Parameter | Value |
@@ -15,7 +15,7 @@ Example:
 
 ```
 POST HTTP/1.1
-http://localhost:8080/cpcds-server/oauth/register/client?redirect_uri=http://localhost:4000/login
+http://localhost:8080/cpcds-server/fhir/oauth/register/client?redirect_uri=http://localhost:4000/login
 ```
 
 The response to the post is 201 CREATED on success with the json body:
@@ -28,6 +28,6 @@ The response to the post is 201 CREATED on success with the json body:
 }
 ```
 
-### GET /oauth/register/client
+### GET /fhir/oauth/register/client
 
 A web interface is available to register a new client.
