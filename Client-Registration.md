@@ -6,7 +6,7 @@ http://cpcds-ri.org/cpcds-server/fhir/oauth/register/client
 
 ### POST /fhir/oauth/register/client
 
-Before the authorization sequence can begin the client must be registered with the system. The endpoint for this is `/oauth/register/client` and the query parameters are:
+Before the authorization sequence can begin the client must be registered with the system. The endpoint for this is `/fhir/oauth/register/client` and the query parameters are:
 | Parameter | Value |
 |-----------|-------|
 | `redirect_uri` | The redirect URI the client will use
