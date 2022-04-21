@@ -18,7 +18,7 @@ The server will automatically include the following Users and Clients when it st
 | Patient4   | Patient4   | password    | 0.1        | Account for `Patient/6da541e2-62f4-42a7-8009-23e2d97116df` from Onyx            |
 | Patient5   | Patient5   | password    | 0.1        | Account for `Patient/ec19f75c-c674-478c-8916-8acb2f1b0a68` from Onyx           |
 
-http://cpcds-ri.org/cpcds-server/debug/Users
+http://cpcds-ri.c3ib.org/cpcds-server/debug/Users
 
 ### Clients
 
@@ -27,7 +27,7 @@ http://cpcds-ri.org/cpcds-server/debug/Users
 | b0c46635-c0b4-448c-a8b9-9bd282d2e05a | http://localhost:4000/login                 | bUYbEj5wpazS8Xv1jyruFKpuXa24OGn9MHuZ3ygKexaI5mhKUIzVEBvbv2uggVf1cW6kYD3cgTbCIGK3kjiMcmJq3OG9bn85Fh2x7JKYgy7Jwagdzs0qufgkhPGDvEoVpImpA4clIhfwn58qoTrfHx86ooWLWJeQh4s0StEMqoxLqboywr8u11qmMHd1xwBLehGXUbqpEBlkelBHDWaiCjkhwZeRe4nVu4o8wSAbPQIECQcTjqYBUrBjHlMx5vXU |
 | 6cfecf41-e364-44ab-a06f-77f8b0c56c2b | https://cpcds-client-ri.herokuapp.com/login | XHNdbHQlOrWXQ8eeXHvZal1EDjI3n2ISlqhtP30Zc89Ad2NuzreoorWQ5P8dPrxtk267SJ23mbxlMzjriAGgkaTnm6Y9f1cOas4Z6xhWXxG43bkIKHhawMR6gGDXAuEWc8wXUHteZIi4YCX6E1qAvGdsXS1KBhkUf1CLcGmauhbCMd73CjMugT527mpLnIebuTp4LYDiJag0usCE6B6fYuTWV21AbvydLnLsMsk83T7aobE4p9R0upL2Ph3OFTE1 |
 
-http://cpcds-ri.org/cpcds-server/debug/Clients
+http://cpcds-ri.c3ib.org/cpcds-server/debug/Clients
 
 ## Debug
 
