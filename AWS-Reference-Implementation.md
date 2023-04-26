@@ -1,15 +1,15 @@
 # Overview
-A version of this reference implementation is hosted on AWS at http://cpcds-ri.c3ib.org/cpcds-server
-- The fhir endpoint is http://cpcds-ri.c3ib.org/cpcds-server/fhir
-- The oauth endpoint is http://cpcds-ri.c3ib.org/cpcds-server/oauth
-- The debug endpoint is http://cpcds-ri.c3ib.org/cpcds-server/debug
-- To register a new client go to http://cpcds-ri.c3ib.org/cpcds-server/oauth/register/client
+A version of this reference implementation is hosted at https://cpcds-server.lantanagroup.com
+- The fhir endpoint is https://cpcds-server.lantanagroup.com/fhir
+- The oauth endpoint is https://cpcds-server.lantanagroup.com/oauth
+- The debug endpoint is https://cpcds-server.lantanagroup.com/debug
+- To register a new client go to https://cpcds-server.lantanagroup.com/oauth/register/client
 
 
 
 ## Endpoints
 
-Using the base url http://cpcds-ri.c3ib.org/cpcds-server the following endpoints are available:
+Using the base url https://cpcds-server.lantanagroup.com the following endpoints are available:
 | Endpoint | Method | Description |
 | -------- | ------ | ----------- |
 | `oauth/register/client` | `GET` | Webpage to register a new client |
@@ -43,5 +43,5 @@ Note: every time the AWS url changes you will need to update `server_address` in
 1. SSH into the instance with `ssh -i {pem file} ubuntu@{ipv6}`
 1. Pull the latest image: `sudo docker pull {your dockerhub username}/cpcds-server-ri`
 1. Stop the current image: `sudo docker stop {container name}`
-1. Run the container: `sudo docker run -d -p 80:8080 -e ADMIN_TOKEN=admin -e SERVER_ADDRESS=http://cpcds-ri.c3ib.org/cpcds-server/fhir/ {your dockerhub username}/cpcds-server-ri`
+1. Run the container: `sudo docker run -d -p 80:8080 -e ADMIN_TOKEN=admin -e SERVER_ADDRESS=https://cpcds-server.lantanagroup.com/fhir/ {your dockerhub username}/cpcds-server-ri`
 
