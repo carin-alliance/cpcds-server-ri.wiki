@@ -6,24 +6,24 @@ This page is a step by step guide for connecting to this reference implementatio
 
 | Title | URL |
 | ----- | --- |
-| FHIR Base | http://cpcds-ri.c3ib.org/cpcds-server/fhir |
-| Metadata | http://cpcds-ri.c3ib.org/cpcds-server/fhir/metadata |
-| Smart Configuration | http://cpcds-ri.c3ib.org/cpcds-server/fhir/.well-known/smart-configuration |
-| Debug log | http://cpcds-ri.c3ib.org/cpcds-server/debug/Log |
-| Registered Clients | http://cpcds-ri.c3ib.org/cpcds-server/debug/Clients |
+| FHIR Base | https://cpcds-server.lantanagroup.com/fhir |
+| Metadata | https://cpcds-server.lantanagroup.com/fhir/metadata |
+| Smart Configuration | https://cpcds-server.lantanagroup.com/fhir/.well-known/smart-configuration |
+| Debug log | https://cpcds-server.lantanagroup.com/debug/Log |
+| Registered Clients | https://cpcds-server.lantanagroup.com/debug/Clients |
 
 
 # Connecting
 
 ## Client Registration
 
-You can register your client [here](http://cpcds-ri.c3ib.org/cpcds-server/fhir/oauth/register/client). Submit your redirect uri and you will be assigned a client id and client secret. Please note this table is purged every time an update to the server is pushed (which can happen at anytime - especially during Connectathons). Before using the server please check your client is still registered. You can see a list of all clients currently registered [here](http://cpcds-ri.c3ib.org/cpcds-server/debug/Clients).
+You can register your client [here](https://cpcds-server.lantanagroup.com/fhir/oauth/register/client). Submit your redirect uri and you will be assigned a client id and client secret. Please note this table is purged every time an update to the server is pushed (which can happen at anytime - especially during Connectathons). Before using the server please check your client is still registered. You can see a list of all clients currently registered [here](https://cpcds-server.lantanagroup.com/debug/Clients).
 
 ## Authorization
 
 This server requires an access token obtained via the SMART on FHIR Standalone Launch Sequence.
 
-The authorization and token endpoints can be found on the [Capability Statement](http://cpcds-ri.c3ib.org/cpcds-server/fhir/metadata) and [Smart Configuration](http://cpcds-ri.c3ib.org/cpcds-server/fhir/.well-known/smart-configuration) files. 
+The authorization and token endpoints can be found on the [Capability Statement](https://cpcds-server.lantanagroup.com/fhir/metadata) and [Smart Configuration](https://cpcds-server.lantanagroup.com/fhir/.well-known/smart-configuration) files. 
 
 When sending a GET request to the authorization endpoint you will be prompted to log in. A full list of users and their passwords can be found on the [Authorization wiki page](https://github.com/carin-alliance/cpcds-server-ri/wiki/Authorization#users).
 
