@@ -22,10 +22,8 @@ Using the base url https://cpcds-server.lantanagroup.com the following endpoints
 | `.well-known/smart-configuration` | `GET` | Smart Configuration JSON object |
 
 
-## Setting Up AWS
+## Setting Up Environment
 
-1. Create a new EC2 instance: t3.large running Ubuntu 18.04 with security group "Port 80"
-1. SSH into the instance with `ssh -i {pem file} ubuntu@{ipv6}`
 1. Install docker
 ```
 $ sudo apt update -y
@@ -34,9 +32,9 @@ $ sudo snap install docker
 1. Pull the latest image: `sudo docker pull {image name from dockerhub}`
 1. Run the container: `sudo docker run -d -p 80:8080 {image name}`
 
-Note: every time the AWS url changes you will need to update `server_address` in `src/main/resources/hapi.properties`
+Note: every time the host server url changes you will need to update `server_address` in `src/main/resources/hapi.properties`
 
-## Updating AWS
+## Updating Environment
 
 1. Build the latest image: `./build-docker-image.sh`
 1. Push the latest image: `docker push {your dockerhub username}/cpcds-server-ri`
