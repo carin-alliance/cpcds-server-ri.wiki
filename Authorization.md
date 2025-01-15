@@ -25,9 +25,9 @@ http://cpcds-ri.c3ib.org/cpcds-server/debug/Users
 | ID                                   | RedirectURI                                 | Secret                                                                                                                                                                                                                                                           |
 | ------------------------------------ | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | b0c46635-c0b4-448c-a8b9-9bd282d2e05a | http://localhost:4000/login                 | bUYbEj5wpazS8Xv1jyruFKpuXa24OGn9MHuZ3ygKexaI5mhKUIzVEBvbv2uggVf1cW6kYD3cgTbCIGK3kjiMcmJq3OG9bn85Fh2x7JKYgy7Jwagdzs0qufgkhPGDvEoVpImpA4clIhfwn58qoTrfHx86ooWLWJeQh4s0StEMqoxLqboywr8u11qmMHd1xwBLehGXUbqpEBlkelBHDWaiCjkhwZeRe4nVu4o8wSAbPQIECQcTjqYBUrBjHlMx5vXU |
-| 6cfecf41-e364-44ab-a06f-77f8b0c56c2b | https://cpcds-client-ri.herokuapp.com/login | XHNdbHQlOrWXQ8eeXHvZal1EDjI3n2ISlqhtP30Zc89Ad2NuzreoorWQ5P8dPrxtk267SJ23mbxlMzjriAGgkaTnm6Y9f1cOas4Z6xhWXxG43bkIKHhawMR6gGDXAuEWc8wXUHteZIi4YCX6E1qAvGdsXS1KBhkUf1CLcGmauhbCMd73CjMugT527mpLnIebuTp4LYDiJag0usCE6B6fYuTWV21AbvydLnLsMsk83T7aobE4p9R0upL2Ph3OFTE1 |
+| 3ec96573-45da-47bd-944e-26727cfef7da | https://cpcds-client.lantanagroup.com/login | MH7rQ8oDplBxMZkcXids6KKP4XcDoxOg1Ud6UvMVE0TgTSSizqKYRZ8m8ZZQtVI6nrQU8XT6bvMzUuPh7UzwVf4IDNf4sgFpfPeljVoim3bNsCuQGDBqMV8oKG3jfqHThvUwnKUv09S4iT0DV6DMf1J0Ggb2iUpZrmPwkHEZJIkCs1kXXdrgP8Ysv3pwTuqyYfGoV6m4nTEdYt8XBwfJFpd0R9WQTPDaPq2W8fuyMYKHzVkUK8OwPV6Rpa2Ct6HR |
 
-http://cpcds-ri.c3ib.org/cpcds-server/debug/Clients
+https://cpcds-server.lantanagroup.com/debug/Clients
 
 ## Debug
 
@@ -39,7 +39,7 @@ There are a few debug endpoints to help with debugging issues related to authori
 | `/debug/Users` | Full view of the authorization Users table |
 | `/debug/Log` | Server log |
 
-The following is an admin access token for the http://cpcds-ri.org:8080/cpcds-server (valid until May 2026):
+The following is an admin access token for the https://cpcds-server.lantanagroup.com/ (valid until May 2026):
 > eyJraWQiOiJOalZCUmpZNU1EbENNVUl3TnpVNFJUQTJRelpGTURRNFF6UTJNREF5UWpWRE5qazFSVE0yUWciLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwOi8vY3BjZHMtcmkub3JnL2NwY2RzLXNlcnZlci9maGlyIiwicGF0aWVudF9pZCI6ImFkbWluIiwiaXNzIjoiaHR0cDovL2NwY2RzLXJpLm9yZy9jcGNkcy1zZXJ2ZXIvZmhpciIsImV4cCI6MTc3ODUzOTg1MCwiaWF0IjoxNjA1NzM5ODUwLCJjbGllbnRfaWQiOiJiMGM0NjYzNS1jMGI0LTQ0OGMtYThiOS05YmQyODJkMmUwNWEiLCJqdGkiOiIxMWUyMWJmNi1hM2FlLTQ4YzAtOTNlMS1kZjk3Y2RmZDVjMmQifQ.Mh-scaKr_HxZZ9G3oZp8sT4CRbadmmvAVhxt4LCaf8WLj_8k9Oxs2-O5oXINxW4Ef0HEOPPu29_I0jUtS1Z79g
 
 The JWT Token Structure is below. A helpful tool for debugging the tokens is [jwt.io](https://jwt.io/).
